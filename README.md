@@ -28,6 +28,12 @@ CRM for Apple device resellers, built from scratch: React frontend, NestJS REST 
 
 ---
 
+## Certifications
+
+<a href="https://www.credly.com/badges/664c655d-8082-401f-b2e0-e77f07a903a1/public_url" target="_blank">
+  <img src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner" width="150" />
+</a>
+
 ## 🛠️ Tech I work with
 
 **Back-end**  
