@@ -43,8 +43,6 @@ CRM for Apple device resellers, built from scratch: React frontend, NestJS REST 
 ![Prisma](https://img.shields.io/badge/ORM-Prisma-informational?style=flat&logo=prisma&logoColor=white&color=0969DA)
 ![Python](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=python&logoColor=white&color=0969DA)
 ![FastAPI](https://img.shields.io/badge/Code-FastAPI-informational?style=flat&logo=fastapi&logoColor=white&color=0969DA)
-![Java](https://img.shields.io/badge/Code-Java-informational?style=flat&logo=openjdk&logoColor=white&color=0969DA)
-![Spring Boot](https://img.shields.io/badge/Code-Spring_Boot-informational?style=flat&logo=springboot&logoColor=white&color=0969DA)
 
 **Databases**  
 ![PostgreSQL](https://img.shields.io/badge/DB-PostgreSQL-informational?style=flat&logo=postgresql&logoColor=white&color=0969DA)
