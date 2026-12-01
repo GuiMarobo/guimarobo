@@ -1,4 +1,4 @@
-# Hi, I'm Guilherme Martins 👋
+# Hello, my name is Guilherme Martins 👋
 
 **Full-Stack Engineer** — NestJS/Node.js · TypeScript/Javascript · AI Tooling · AWS certified
 
