@@ -1,6 +1,6 @@
 # Hello, my name is Guilherme Martins 👋
 
-**Full-Stack Engineer** — NestJS/Node.js · TypeScript/Javascript · AI Tooling · AWS certified
+**Full-Stack Engineer** | NestJS/Node.js · TypeScript/Javascript · AI Tooling · AWS certified
 
 I build and maintain production-grade backends and APIs. I'm currently a Full-Stack Developer at **Semantix** (ex-Atos LATAM), working on large NestJS/Node.js platforms used by multiple companies: I've led zero-downtime toolchain upgrades across 16 clients and built an AI-driven OWASP security review framework adopted as my team's standard. On the side, I'm building an LLM gateway (Portunus) and exploring how AI agents and MCP can make engineering workflows safer and faster.
 
@@ -12,9 +12,9 @@ I build and maintain production-grade backends and APIs. I'm currently a Full-St
 
 ## What I'm working on
 
-- **Security + AI** — encoding OWASP ASVS, WSTG and Top 10 into reusable AI steering files that generate specs and vulnerability findings.
-- **LLM infrastructure** — Portunus Gateway: caching, rate limits, budgets, fallback and observability for LLM calls.
-- **Cloud** — AWS Certified Cloud Practitioner, going deeper on infrastructure and observability.
+- **Security + AI**: Encoding OWASP ASVS, WSTG and Top 10 into reusable AI steering files that generate specs and vulnerability findings.
+- **LLM infrastructure**: Portunus Gateway: caching, rate limits, budgets, fallback and observability for LLM calls.
+- **Cloud**: AWS Certified Cloud Practitioner, going deeper on infrastructure and observability.
 
 ## 🚀 Featured projects
 
